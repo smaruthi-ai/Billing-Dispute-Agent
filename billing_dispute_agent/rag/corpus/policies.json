@@ -1,0 +1,88 @@
+[
+  {
+    "doc_id": "POL-BACKBILL",
+    "version": "v1",
+    "title": "Back-billing (SLC 21BA)",
+    "source": "Supplier billing policy, aligned to Ofgem SLC 21BA",
+    "effective_from": "2018-05-01",
+    "effective_to": null,
+    "sections": [
+      {"heading": "Rule", "text": "Domestic and micro-business customers must not be charged for energy used more than 12 months before the date of the bill or charge recovery action. Remove any charge for consumption older than 12 months from a back-bill."},
+      {"heading": "Exception", "text": "The 12-month limit does not apply where the customer was obstructive or manifestly unreasonable, for example repeatedly refusing access for a meter read. Only a specialist may apply this exception, and only with documented evidence. The agent must route these cases to tier 3."},
+      {"heading": "Customer explanation", "text": "Explain that the back-bill has been limited to the last 12 months under the back-billing rules and show the date from which charges apply."}
+    ]
+  },
+  {
+    "doc_id": "POL-COMPLAINTS",
+    "version": "v1",
+    "title": "Complaint handling and Energy Ombudsman escalation",
+    "source": "Supplier complaints procedure",
+    "effective_from": "2020-01-01",
+    "effective_to": "2027-03-31",
+    "sections": [
+      {"heading": "Escalation window", "text": "A customer may refer a complaint to the Energy Ombudsman 8 weeks after first raising it, or earlier if we issue a deadlock letter."},
+      {"heading": "Final response", "text": "Every final response and deadlock letter must explain the customer's right to go to the Energy Ombudsman, that the service is free, and give its contact details. Final responses are issued by a person."}
+    ]
+  },
+  {
+    "doc_id": "POL-COMPLAINTS",
+    "version": "v2",
+    "title": "Complaint handling and Energy Ombudsman escalation",
+    "source": "Supplier complaints procedure (sample future version, illustrative effective date)",
+    "effective_from": "2027-04-01",
+    "effective_to": null,
+    "sections": [
+      {"heading": "Escalation window", "text": "A customer may refer a complaint to the Energy Ombudsman 6 weeks after first raising it, or earlier if we issue a deadlock letter."},
+      {"heading": "Final response", "text": "Every final response and deadlock letter must explain the customer's right to go to the Energy Ombudsman, that the service is free, and give its contact details. Final responses are issued by a person."}
+    ]
+  },
+  {
+    "doc_id": "POL-ATP",
+    "version": "v1",
+    "title": "Ability to pay and collection during disputes",
+    "source": "Supplier debt and affordability policy, aligned to SLC 27",
+    "effective_from": "2023-01-01",
+    "effective_to": null,
+    "sections": [
+      {"heading": "Collection hold", "text": "Pause collection of the disputed amount while a billing dispute is investigated. Undisputed amounts continue as normal unless the customer is in payment difficulty."},
+      {"heading": "Repayment plans", "text": "Repayment plans must reflect the customer's ability to pay based on an income and expenditure assessment. Offer free debt advice signposting, such as Citizens Advice or StepChange."}
+    ]
+  },
+  {
+    "doc_id": "POL-ESTREADS",
+    "version": "v1",
+    "title": "Correcting estimated bills",
+    "source": "Supplier metering and billing procedure",
+    "effective_from": "2022-06-01",
+    "effective_to": null,
+    "sections": [
+      {"heading": "Accepting reads", "text": "An actual read from a smart meter or engineer replaces estimated reads for the same period. A customer read is accepted if it is supported by a dated photo and sits within the plausible range for the meter's history."},
+      {"heading": "Re-billing", "text": "Re-bill the affected period using the billing engine. Do not calculate amounts by hand. Recalculate the Direct Debit amount after any correction."},
+      {"heading": "Suspect data", "text": "If smart readings look implausible, such as a sudden spike or zero usage, do not re-bill on that data. Book a meter inspection and hold collection of the disputed amount."}
+    ]
+  },
+  {
+    "doc_id": "POL-GOODWILL",
+    "version": "v1",
+    "title": "Goodwill and compensation payments",
+    "source": "Supplier customer service policy",
+    "effective_from": "2024-01-01",
+    "effective_to": null,
+    "sections": [
+      {"heading": "Limits", "text": "Goodwill up to 30 pounds can be approved automatically. 30 to 150 pounds needs a team leader. Over 150 pounds needs a manager. Guaranteed Standards payments use the current Ofgem table amounts."},
+      {"heading": "No promises", "text": "Never promise compensation before it is approved. Describe pending requests as under review."}
+    ]
+  },
+  {
+    "doc_id": "POL-VULN",
+    "version": "v1",
+    "title": "Vulnerable customers and the Priority Services Register",
+    "source": "Supplier vulnerability policy",
+    "effective_from": "2023-01-01",
+    "effective_to": null,
+    "sections": [
+      {"heading": "Crisis", "text": "If a customer mentions suicide, self-harm, a threat to life, or loss of supply where someone depends on medical equipment, stop the billing conversation and transfer to a trained colleague immediately."},
+      {"heading": "PSR referral", "text": "Offer to add eligible customers to the Priority Services Register with their consent, and signpost the Extra Help Unit where they need more support."}
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[project]
+name = "billing-dispute-agent"
+version = "0.2.0"
+description = "Billing dispute specialist agent for a UK energy supplier (LangGraph + LangChain)"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0",
+    "langchain>=1.0",
+    "langchain-core>=1.0",
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+llm = ["langchain-anthropic>=1.0"]
+google = ["langchain-google-genai>=4.0"]
+web = ["fastapi>=0.110", "uvicorn>=0.29"]
+gcp = ["langchain-google-genai>=4.0", "google-cloud-aiplatform[agent_engines,langchain]"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+include = ["billing_dispute_agent*"]
+
+[tool.setuptools.package-data]
+billing_dispute_agent = ["rag/corpus/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
