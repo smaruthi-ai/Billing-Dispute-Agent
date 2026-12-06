@@ -1,7 +1,26 @@
 # Billing Dispute Agent
 
+![CI](../../actions/workflows/ci.yml/badge.svg)
+
 A billing dispute specialist for a UK energy supplier, built with LangGraph and LangChain.
 Code owns routing, guardrails, approvals and execution; LLM sub-agents own the reasoning.
+
+## Documentation
+
+| Document | Contents |
+| --- | --- |
+| [Product Requirements (PRD)](docs/PRD.md) | Problem, users, scope, requirements, approval rules, regulation, metrics, risks |
+| [High-Level Design (HLD)](docs/HLD.md) | System context, component architecture, end-to-end flow, deployment |
+| [Low-Level Design (LLD)](docs/LLD.md) | Modules, state machine, classes, data contracts, guardrails, RAG, retries, config, testing |
+| [Evals, Guardrails and RAG](docs/EVALS_GUARDRAILS_RAG.md) | Six guardrail layers, date-aware policy retrieval, eval levels, gates and latest results |
+
+![Component architecture](docs/images/hld-components.png)
+
+### Web app
+
+| Approval needed | Crisis hand-off | Eval suite |
+| --- | --- | --- |
+| ![Approval](docs/images/ui-approval.png) | ![Crisis](docs/images/ui-crisis-handoff.png) | ![Evals](docs/images/ui-evals.png) |
 
 ## Quick start
 
