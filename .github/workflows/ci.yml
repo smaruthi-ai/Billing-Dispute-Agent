@@ -17,8 +17,7 @@ jobs:
           cache: pip
 
       - name: Install
-        run: pip install -e ".[dev,web]"
-
+        run: pip install -e ".[dev,web,llm]"
       - name: Unit tests
         run: pytest -q
 
