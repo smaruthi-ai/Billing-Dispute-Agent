@@ -40,8 +40,7 @@ def build_chat_model(settings: Settings, model: str | None = None):
         return ChatGoogleGenerativeAI(model=name, temperature=settings.temperature,
                                       max_retries=0, timeout=settings.model_timeout_s)
     from langchain_anthropic import ChatAnthropic
-    return ChatAnthropic(model=name, temperature=settings.temperature, max_retries=0,
-                         timeout=settings.model_timeout_s)
+    return ChatAnthropic(model=name, max_retries=0, timeout=settings.model_timeout_s)
 
 
 def build_resilience_middleware(settings: Settings) -> list:
