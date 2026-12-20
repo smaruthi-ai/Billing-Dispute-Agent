@@ -109,10 +109,11 @@ def test_crisis_still_detected_when_model_down():
     assert s["handoff_reason"] == "crisis"
 
 
-def test_resilience_middleware_built_for_google(monkeypatch):
-    monkeypatch.setenv("GOOGLE_API_KEY", "dummy")
+def test_resilience_middleware_built_for_claude(monkeypatch):
+    pytest.importorskip("langchain_anthropic", reason="install the [llm] extra to run this test")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "dummy")
     from billing_dispute_agent.agents.runners import build_resilience_middleware
     from billing_dispute_agent.config import Settings
-    mw = build_resilience_middleware(Settings(provider="google", model="gemini-3.5-flash",
-                                              fallback_models=("gemini-2.5-flash",)))
+    mw = build_resilience_middleware(Settings(provider="anthropic", model="claude-sonnet-5-5",
+                                              fallback_models=("claude-haiku-5-5",)))
     assert [type(m).__name__ for m in mw] == ["ModelFallbackMiddleware", "ModelRetryMiddleware"]
